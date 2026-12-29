@@ -46,12 +46,6 @@ Active contributor and pull-request reviewer across Java, security, and cloud-na
 - **[kubernetes/website](https://github.com/kubernetes/website/pulls?q=author%3Aandrzejsydor)** & **[kubernetes/minikube](https://github.com/kubernetes/minikube/pull/10251)** — merged documentation & cheatsheet PRs ([#26017](https://github.com/kubernetes/website/pull/26017), [#26050](https://github.com/kubernetes/website/pull/26050), [#26104](https://github.com/kubernetes/website/pull/26104)).
 - **[akullpp/awesome-java](https://github.com/akullpp/awesome-java/pulls?q=reviewed-by%3Aandrzejsydor)**, **[bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises/pulls?q=reviewed-by%3Aandrzejsydor)**, **[docker/labs](https://github.com/docker-archive-public/docker.labs/pull/517)**, & **[apache/airflow](https://github.com/apache/airflow/pulls?q=author%3Aandrzejsydor)** — community PR reviews and documentation contributions.
 
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-liard-delta.vercel.app/?username=andrzejsydor" alt="andrzejsydor" /></a> </p>
-
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=andrzejsydor" alt="andrzejsydor" /></a> </p> -->
-
-
 ---
 
 ## 📚 Training & Continuous Learning
@@ -88,22 +82,9 @@ Active contributor and pull-request reviewer across Java, security, and cloud-na
 
 </div>
 
-## Some of my Github Stats
-<p align=left> <img src=https://komarev.com/ghpvc/?username=andrzejsydor alt=andrzejsydor /> </p>
-<!-- <p align=left> <img src=https://profile-counter.glitch.me/%7Bandrzejsydor%7D/count.svg alt=andrzejsydor /> </p> -->
+## 📊 GitHub Stats
 
-[![Github stats](https://github-readme-stats.vercel.app/api?username=andrzejsydor&show_icons=true&include_all_commits=true)](https://github.com/andrzejsydor/github-readme-stats)
-
-[![](https://github-readme-stats.vercel.app/api?username=andrzejsydor)](https://github.com/anuraghazra/github-readme-stats)
-
-<!--
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andrzejsydor&layout=compact)](https://github.com/andrzejsydor/github-readme-stats)
--->
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=andrzejsydor&theme=monokai)
-
-![](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=andrzejsydor&mode=repo-aggregate)
-
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=andrzejsydor&show_icons=true&include_all_commits=true)](https://github.com/andrzejsydor)
 
 ---
 
