@@ -9,12 +9,22 @@
 [![X](https://img.shields.io/badge/X-@AndrzejSydor-000000?style=flat&logo=x&logoColor=white)](https://x.com/AndrzejSydor)
 
 ## 🔧 Technologies & Tools
-![](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=java&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Cloud-AWS-informational?style=flat&logo=amazon-aws&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Kubernetes-informational?logo=kubernetes&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Kafka-informational?style=flat&logo=apache-kafka&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Security-informational?style=flat&logo=security&logoColor=white&color=8A2BE2)
+![](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![](https://img.shields.io/badge/AppSec_%26_OWASP-8A2BE2?style=flat&logo=owasp&logoColor=white)
+
+## 🛡️ Cloud & Security Highlights
+
+- **[AWS Certified Security – Specialty](https://www.credly.com/badges/13f8dacd-57ab-4ef0-81bd-561382f0cc88)** — specialized certification covering cloud security architecture, IAM, KMS, incident response, and secure workloads on AWS.
+- **[AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/95512fe2-bebd-43f5-878c-5279a2a5742a)** — designing resilient, cost-optimized, and scalable AWS architectures.
+- **7 SecureFlag Application & DevOps Security paths** (OWASP Top 10, Java & API Security, Docker, Kubernetes) · **[View all 20 badges on Credly →](https://www.credly.com/users/andrzej-sydor/badges)**
+
+[![AWS Certified Security – Specialty](https://img.shields.io/badge/AWS_Certified-Security_Specialty-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/13f8dacd-57ab-4ef0-81bd-561382f0cc88)
+[![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/95512fe2-bebd-43f5-878c-5279a2a5742a)
 
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-liard-delta.vercel.app/?username=andrzejsydor" alt="andrzejsydor" /></a> </p>
@@ -25,16 +35,6 @@
 ---
 
 ## 🏆 Certifications & Achievements
-
-### AWS Certifications
-<div align="left">
-  
-[![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS_Solutions_Architect-Associate-FF9900?style=flat&logo=amazon-aws&logoColor=white)](https://www.credly.com/badges/95512fe2-bebd-43f5-878c-5279a2a5742a)
-[![AWS Certified Security – Specialty](https://img.shields.io/badge/AWS_Security-Specialty-FF9900?style=flat&logo=amazon-aws&logoColor=white)](https://www.credly.com/badges/13f8dacd-57ab-4ef0-81bd-561382f0cc88)
-
-[View all 20 badges on Credly →](https://www.credly.com/users/andrzej-sydor/badges)
-
-</div>
 
 ### Security Training & Certifications
 <div align="left">
