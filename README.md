@@ -1,9 +1,12 @@
-## Hi 👋, I'm Andrzej
+## Hi 👋, I'm Andrzej Sydor
 
-> Software Engineer specializing in Java, AWS, and cloud-native architectures. Passionate about building scalable, secure microservices and contributing to open-source projects.
+> **Senior Software Engineer with 15+ years of experience in Java**, AWS, and cloud-native microservices.
+>
+> I currently focus on designing and securing scalable Java/Spring Boot distributed systems on AWS and Kubernetes, applying cloud and application security practices (AWS Security – Specialty, OWASP), and integrating AI-assisted workflows into daily engineering. Outside production systems, I actively review open-source pull requests across Java, security, and cloud-native ecosystems.
 
-[![Github Badge](https://img.shields.io/badge/-andrzejsydor-grey?style=flat&logo=github&logoColor=white&link=https://github.com/andrzejsydor/)](https://www.github.com/andrzejsydor/) 
-[![Twitter Badge](https://img.shields.io/badge/-AndrzejSydor-00acee?style=flat&logo=twitter&logoColor=white&link=https://twitter.com/AndrzejSydor/)](https://www.twitter.com/AndrzejSydor/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrzej_Sydor-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrzejsydor/)
+[![GitHub](https://img.shields.io/badge/GitHub-andrzejsydor-181717?style=flat&logo=github&logoColor=white)](https://github.com/andrzejsydor)
+[![X](https://img.shields.io/badge/X-@AndrzejSydor-000000?style=flat&logo=x&logoColor=white)](https://x.com/AndrzejSydor)
 
 ## 🔧 Technologies & Tools
 ![](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=java&logoColor=white&color=2bbc8a)
@@ -95,9 +98,9 @@
 
 <div align="left">
 
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrzejsydor/) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrzejsydor/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andrzejsydor)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/AndrzejSydor)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AndrzejSydor)
 
 </div>
 
