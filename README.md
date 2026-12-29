@@ -26,6 +26,26 @@
 [![AWS Certified Security – Specialty](https://img.shields.io/badge/AWS_Certified-Security_Specialty-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/13f8dacd-57ab-4ef0-81bd-561382f0cc88)
 [![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/95512fe2-bebd-43f5-878c-5279a2a5742a)
 
+## 🚀 Featured Projects
+
+<!-- TODO: Add flagship Java/AWS/Security/AI project at the top of this list once published -->
+
+| Project | Focus | Description |
+|---|---|---|
+| **[knowledge](https://github.com/andrzejsydor/knowledge)** | Java, Architecture, AWS, K8s, Security, AI | Actively maintained engineering knowledge base covering JVM internals, Spring Boot, microservices, system design, Kafka, Kubernetes, and security. |
+| **[demo-xss](https://github.com/andrzejsydor/demo-xss)** | Java, Spring Boot, AppSec, Docker | Hands-on Spring Boot + Docker application for testing and demonstrating XSS (Cross-Site Scripting) vulnerabilities and mitigations. |
+| **[devops](https://github.com/andrzejsydor/devops)** | Docker, DevOps, Security | Practical containerization, Docker security, and DevOps command references and lab setups. |
+
+## 🌍 Open Source
+
+Active contributor and pull-request reviewer across Java, security, and cloud-native repositories:
+
+- **[resilience4j/resilience4j](https://github.com/resilience4j/resilience4j/pulls?q=involves%3Aandrzejsydor)** — merged PR ([#2162](https://github.com/resilience4j/resilience4j/pull/2162)) and code reviews on Spring/CI changes.
+- **[OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries/pulls?q=reviewed-by%3Aandrzejsydor)** — PR reviews on API security, OWASP assessment, Clickjacking, and supply-chain security cheat sheets.
+- **[spring-projects/spring-petclinic](https://github.com/spring-projects/spring-petclinic/pulls?q=involves%3Aandrzejsydor)** — merged PRs ([#1537](https://github.com/spring-projects/spring-petclinic/pull/1537), [#1538](https://github.com/spring-projects/spring-petclinic/pull/1538)) and PR reviews.
+- **[kubernetes/website](https://github.com/kubernetes/website/pulls?q=author%3Aandrzejsydor)** & **[kubernetes/minikube](https://github.com/kubernetes/minikube/pull/10251)** — merged documentation & cheatsheet PRs ([#26017](https://github.com/kubernetes/website/pull/26017), [#26050](https://github.com/kubernetes/website/pull/26050), [#26104](https://github.com/kubernetes/website/pull/26104)).
+- **[akullpp/awesome-java](https://github.com/akullpp/awesome-java/pulls?q=reviewed-by%3Aandrzejsydor)**, **[bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises/pulls?q=reviewed-by%3Aandrzejsydor)**, **[docker/labs](https://github.com/docker-archive-public/docker.labs/pull/517)**, & **[apache/airflow](https://github.com/apache/airflow/pulls?q=author%3Aandrzejsydor)** — community PR reviews and documentation contributions.
+
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-liard-delta.vercel.app/?username=andrzejsydor" alt="andrzejsydor" /></a> </p>
 
