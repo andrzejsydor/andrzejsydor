@@ -54,10 +54,12 @@ Active contributor and pull-request reviewer across Java, security, and cloud-na
 
 ---
 
-## 🏆 Certifications & Achievements
+## 📚 Training & Continuous Learning
 
-### Security Training & Certifications
+### Security & AI Courses
 <div align="left">
+
+**Application & DevOps Security (SecureFlag):**
 
 - [Web Security with OWASP Top 10 Learning Path](https://www.secureflag.com/s?c254e1d0-95a8-4800-be51-7d892a688bf9)
 - [OWASP Top 10:2021 in Java Learning Path](https://www.secureflag.com/s?974c4c6f-630f-435d-8f94-8b4c2e6f5a3f)
@@ -67,29 +69,20 @@ Active contributor and pull-request reviewer across Java, security, and cloud-na
 - [Introductory Secure DevOps with Docker](https://www.secureflag.com/s?0ec1b037-36ff-46ad-9609-85fb78b7c9a9)
 - [Introductory Secure DevOps with Kubernetes](https://www.secureflag.com/s?6ed3fa4f-3c4a-41a5-a075-db172aeaa4c9)
 
-</div>
-
-### AI Training & Certifications
-<div align="left">
+<!-- TODO: Link AI courses to the flagship project once built ("certyfikaty + co z tym zbudowałem") -->
+**AI Engineering Courses:**
 
 - [Claude Code in Action](https://verify.skilljar.com/c/6a633ppc4xu4)
 - [Claude 101](https://verify.skilljar.com/c/ux3txxzi5vz3)
 
 </div>
 
-
-### Coding Platforms
+### Coding & Learning Platforms
 <div align="left">
 
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/andrzejsydor?hr_r=1)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/andrzejsydor/)
 [![StackOverflow](https://img.shields.io/badge/StackOverflow-FE7A16?style=flat&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/1029822/andrzej-sydor)
-
-</div>
-
-### Learning Platforms
-<div align="left">
-
 [![Linux Foundation](https://img.shields.io/badge/Linux_Foundation-000000?style=flat&logo=linux-foundation&logoColor=white)](https://openprofile.dev/profile/andrzejsydor)
 [![Pluralsight](https://img.shields.io/badge/Pluralsight-F15B2A?style=flat&logo=pluralsight&logoColor=white)](https://app.pluralsight.com/profile/andrzej-sydor)
 
